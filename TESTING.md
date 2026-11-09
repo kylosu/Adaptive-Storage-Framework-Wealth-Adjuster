@@ -10,7 +10,7 @@ python tools/sfwa_test.py close-session
 python tools/sfwa_test.py release-check
 ```
 
-The runner uses the active `ModsConfig.xml`. Back it up, set the test mod list, and restore it afterwards. The installed mod folder must match the working tree (`About`, `Assemblies`, `Languages`).
+The runner loads the `default` mod set from `DevTests/devtests.json` (Harmony, Core, Adaptive Storage Framework, Vanilla Expanded Framework, VFE Props and Decor, Reel's Expanded Storage, this mod) in its own save-data folder; your `ModsConfig.xml` is never changed. Add `--mods full` for the full mod list. The installed mod folder must match the working tree (`About`, `Assemblies`, `Languages`).
 
 ## Result recording
 

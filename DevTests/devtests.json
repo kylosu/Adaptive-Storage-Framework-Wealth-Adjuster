@@ -7,5 +7,9 @@
   "devProject": "DevTests/StorageFrameworkWealthAdjuster.DevTests.csproj",
   "evidenceFolder": "StorageFrameworkWealthAdjusterTests",
   "runtimeFolders": ["About", "Assemblies", "Languages"],
-  "runtimeFiles": []
+  "runtimeFiles": [],
+  "modSets": {
+    "default": ["brrainz.harmony", "ludeon.rimworld", "adaptive.storage.framework", "oskarpotocki.vanillafactionsexpanded.core",
+                "vanillaexpanded.vfepropsanddecor", "reel.expanded.storage", "kylemhb.storageframeworkwealthadjuster"]
+  }
 }
