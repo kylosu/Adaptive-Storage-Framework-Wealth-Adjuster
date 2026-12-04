@@ -37,6 +37,6 @@ Released under the GNU General Public License v3.0. Commercial use is allowed. D
 Support me on Ko-fi.
 
 [url=https://ko-fi.com/I7L525WMJ6][img]https://img.shields.io/badge/Support_me_on_Ko--fi-72a4f2?style=for-the-badge&logo=kofi&logoColor=white[/img][/url]
-[url=https://github.com/KyleMHB/Adaptive-Storage-Framework-Wealth-Adjuster][img]https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white[/img][/url]
+[url=https://github.com/kylosu/Adaptive-Storage-Framework-Wealth-Adjuster][img]https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white[/img][/url]
 
 To report a problem, post in the comments with your Player.log file and your mod list.
