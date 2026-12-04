@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Adaptive Storage Framework Wealth Adjuster</name>
-  <author>KyleMHB</author>
+  <author>kylosu</author>
   <packageId>kylemhb.storageframeworkwealthadjuster</packageId>
   <supportedVersions><li>1.7</li></supportedVersions>
   <modVersion>1.0.0</modVersion>
